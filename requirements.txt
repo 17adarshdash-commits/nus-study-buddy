@@ -1,0 +1,7 @@
+opencv-python
+numpy
+tensorflow
+google-generativeai
+pygame
+customtkinter
+python-dotenv
